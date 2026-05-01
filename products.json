@@ -1,0 +1,50 @@
+[
+    {
+        "name": "iphone",
+        "price": 154,
+        "featured": true,
+        "company": "apple"
+    },
+    {
+        "name": "iphone10",
+        "price": 1154,
+        "featured": true,
+        "company": "oppo"
+    },
+    {
+        "name": "watch",
+        "price": 1154,
+        "featured": false,
+        "company": "apple"
+    },
+    {
+        "name": "mi phone",
+        "price": 1054,
+        "featured": false,
+        "company": "mi"
+    },
+    {
+        "name": "samsung basic",
+        "price": 2054,
+        "featured": false,
+        "company": "samsung"
+    },
+    {
+        "name": "samsung pro",
+        "price": 2254,
+        "featured": false,
+        "company": "samsung"
+    },
+    {
+        "name": "iphone20",
+        "price": 20054,
+        "featured": false,
+        "company": "apple"
+    },
+    {
+        "name": "reno",
+        "price": 20054,
+        "featured": true,
+        "company": "apple"
+    }
+]
